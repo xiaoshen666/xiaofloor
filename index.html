@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0A0A0A" />
+    <title>XiaoFloor Demo | 地板展示型官网演示项目</title>
+    <meta name="description" content="XiaoFloor Demo 是一个部署在 GitHub Pages 上的地板展示型官网演示项目，包含首页、产品、案例、关于和联系页面。" />
+    <meta name="keywords" content="XiaoFloor Demo,地板展示,GitHub Pages,React,Vite,静态网站,官网演示" />
+    <meta name="author" content="xiaoshen666" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="XiaoFloor Demo | 地板展示型官网演示项目" />
+    <meta property="og:description" content="React + Vite + Tailwind CSS 构建的 GitHub Pages 静态站点 demo。" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content="XiaoFloor Demo" />
+
+    <!-- 字体：Google Fonts 衬线英文 + 思源黑体中文 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800&family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+
+    <!-- GitHub Pages SPA 路由恢复脚本 -->
+    <script type="text/javascript">
+      (function (l) {
+        if (l.search[1] === "/") {
+          var decoded = l.search
+            .slice(1)
+            .split("&")
+            .map(function (s) {
+              return s.replace(/~and~/g, "&");
+            })
+            .join("?");
+          window.history.replaceState(
+            null,
+            null,
+            l.pathname.slice(0, -1) + decoded + l.hash
+          );
+        }
+      })(window.location);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
